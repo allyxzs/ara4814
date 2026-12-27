@@ -1,0 +1,10 @@
+name: ara4814
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Garment Patternmaking Curator — garment patternmaking curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4814, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4814:
+    main: src/main.cr
